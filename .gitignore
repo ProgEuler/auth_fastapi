@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# Mac/Linux/Windows system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# SQLite
+*.sqlite3
+*.db
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# FastAPI/Uvicorn
+uvicorn.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MongoDB local data (if any)
+data/db/
+
+# Uploaded files
+uploads/
+
+# Secrets / credentials
+secrets.json
+credentials.json
+
+# Docker
+docker-compose.override.yml
+
+# Node (if frontend exists)
+node_modules/
+.next/
+out/
+
+# Excel / CSV generated files
+*.csv
+*.xlsx
